@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Our Story</title>
+<title>हमारी कहानी</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Caveat:wght@500&family=Hind:wght@400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--wine:#240b18;--plum:#431729;--rose:#e8a5b3;--blush:#f8e3e6;--gold:#d9b27c;
---serif:'Cormorant Garamond',Georgia,serif;--hand:'Caveat','Segoe Script',cursive}
+--serif:'Hind','Noto Serif Devanagari',Georgia,serif;--hand:'Hind','Noto Serif Devanagari',serif}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{background:var(--wine);color:var(--blush);font:400 1.25rem/1.6 var(--serif);overflow-x:hidden}
@@ -126,42 +126,42 @@ main::before{left:1rem}
   <div class="panel l"></div><div class="panel r"></div>
   <div class="intro-in">
     <h1 id="introTitle">For Her</h1>
-    <p>Every moment we’ve kept, in one place.</p>
-    <button class="open" id="openBtn">Open our story</button>
+    <p>कुछ तस्वीरें, कुछ यादें… और हर बार बस तुम।</p>
+    <button class="open" id="openBtn">हमारी कहानी खोलो</button>
   </div>
 </section>
 
 <header class="hero">
   <div>
-    <h2 id="heroTitle">Our story, so far</h2>
+    <h2 id="heroTitle">अब तक की हमारी कहानी</h2>
     <div class="counter" aria-label="Time together">
-      <div><b id="cd">0</b><span>days</span></div>
-      <div><b id="ch">0</b><span>hours</span></div>
-      <div><b id="cm">0</b><span>minutes</span></div>
-      <div><b id="cs">0</b><span>seconds</span></div>
+      <div><b id="cd">0</b><span>दिन</span></div>
+      <div><b id="ch">0</b><span>घंटे</span></div>
+      <div><b id="cm">0</b><span>मिनट</span></div>
+      <div><b id="cs">0</b><span>सेकंड</span></div>
     </div>
-    <p>and I’d choose every one of them again.</p>
-    <p class="hint">Scroll slowly. Each memory opens.</p>
+    <p>और इन हर एक पल को मैं फिर से चुनूँगा—बस तुम्हारे साथ।</p>
+    <p class="hint">धीरे-धीरे नीचे आना… हर याद में हमारी थोड़ी-सी दुनिया है।</p>
   </div>
 </header>
 
 <main id="timeline"></main>
 
 <section class="snaps">
-  <h2>Little moments</h2>
-  <p>The goofy, blurry, unposed ones. My favorites.</p>
+  <h2>हमारे छोटे-छोटे पल</h2>
+  <p>बिना तैयारी वाली तस्वीरें, बेवकूफ़ियाँ और वो पल जिनमें हम बस हम थे।</p>
   <div class="grid" id="snapGrid"></div>
 </section>
 
 <section class="letter">
-  <h2>One more thing</h2>
+  <h2>और तुमसे एक बात…</h2>
   <div id="typed" aria-live="polite"></div>
   <p class="sign" id="sign"></p>
 </section>
 
 <div id="lb" role="dialog" aria-modal="true" aria-label="Memory">
   <div class="card" id="card"></div>
-  <div class="nav"><button id="prev">Previous</button><button id="close">Close</button><button id="next">Next</button></div>
+  <div class="nav"><button id="prev">पिछली याद</button><button id="close">बंद करो</button><button id="next">अगली याद</button></div>
 </div>
 
 <script>
@@ -170,29 +170,29 @@ const CONFIG = {
   herName: "Arushi",
   yourName: "Lakshya",
   startDate: "2026-01-15T18:58:00",          // change to the day it all began
-  letter: "From a small screen in January to foggy winter mornings in December, every moment with you has been my favorite part of the year.\n\nThank you for the laughs, the blurry photos, the quiet days and the loud ones.\n\nThis page is small, but what I feel is not. I’m so happy it’s you.\n\nHere’s to every memory still waiting for us."
+  letter: "जनवरी की उस छोटी-सी स्क्रीन से लेकर दिसंबर की धुंध भरी सुबह तक… पता ही नहीं चला कि तुम मेरी रोज़मर्रा की ज़िंदगी का इतना ख़ूबसूरत हिस्सा कब बन गईं।\n\nतुम्हारे साथ हँसना, बेवजह बातें करना, छोटी-छोटी बातों पर मुस्कुराना और कभी-कभी बस चुपचाप साथ रहना—ये सब मेरे लिए बहुत मायने रखता है।\n\nमैं हर पल को परफ़ेक्ट नहीं कहूँगा, लेकिन तुम्हारे साथ बिताए हुए पल मेरे सबसे अपने हैं। और अगर मुझे फिर से शुरुआत करने का मौका मिले, तो मैं फिर तुम्हें ही चुनूँगा।\n\nये पेज हमारी कहानी का बस एक छोटा-सा कोना है। असली कहानी तो अभी लिखनी बाकी है… और मैं उसे तुम्हारे साथ लिखना चाहता हूँ।"
 };
-const P=n=>"photos/"+n+".jpg", V=n=>({type:"video",src:"videos/"+n+".mp4",poster:"photos/"+n+"-poster.jpg"});
-// Rewrite the titles and stories in your own words. Photos live in /photos and /videos.
+const P=n=>n+".jpg", V=n=>({type:"video",src:n+".mp4",poster:n+"-poster.jpg"});
+// सभी तस्वीरें और वीडियो repository के root folder में रखे गए हैं।
 const MEMORIES = [
-  {date:"15 January 2026", title:"Across the screen", cap:"Hello, you", media:[{src:P("jan15-call")}],
-   text:"Before every hug, there was this little screen and that shy smile. Add what you remember about this call."},
-  {date:"1 February 2026", title:"Coffee, with me on her screen", cap:"Café lights", media:[{src:P("feb01-cafe-a")},{src:P("feb01-cafe-b")}],
-   text:"She was at the café, I was in the corner of her screen in my sunglasses. Not together yet, but close enough to grin."},
-  {date:"24 February 2026", title:"Another late call", cap:"Chin on hand", media:[{src:P("feb24-call")}],
-   text:"Denim jacket, soft smile, and a call I didn’t want to end."},
-  {date:"28 February 2026", title:"That smile", cap:"Warm lights, warmer smile", ratio:"3/4", media:[{src:P("feb28-cafe")}],
-   text:"Cheek on her hand, fairy lights behind her, and the whole café faded away."},
-  {date:"15 June 2026", title:"Finally, side by side", cap:"Her squint, my calm", media:[{src:P("jun15-metro")}],
-   text:"Heads together at the metro station. She’s squinting, I’m pretending to be calm. Peak us."},
-  {date:"31 July 2026", title:"The auto ride", cap:"Red tee, my shades", media:[{src:P("jul31-rickshaw")}],
-   text:"Squeezed into an auto-rickshaw for a selfie. Sunlight, a breeze, and you leaning on me."},
-  {date:"25 November 2026", title:"The black saree night", cap:"Gold borders, fairy lights", ratio:"3/4", media:[{src:P("dec06-saree")},{src:P("dec06-collage")}],
-   text:"You in a black saree with golden borders, me in a suit trying to keep up. Some blurry, some perfect, all unforgettable."},
-  {date:"17 December 2026", title:"A foggy winter morning", cap:"Earmuffs and a kiss", media:[{src:P("dec17-fog-a")},{src:P("dec17-fog-b")},V("v1"),V("v2"),V("v3")],
-   text:"Fog on the road, earmuffs on, and a kiss on her cheek. Tap through the photos and the little videos from that day."},
+  {date:"15 January 2026", title:"एक छोटी-सी स्क्रीन से", cap:"पहली-सी मुस्कान", media:[{src:P("jan15-call")}],
+   text:"शुरुआत में हमारे बीच एक स्क्रीन थी, और उस स्क्रीन पर तुम्हारी वो प्यारी-सी मुस्कान। तब भी तुमसे बात करके दिन थोड़ा और अच्छा हो जाता था।"},
+  {date:"1 February 2026", title:"कैफ़े की रौशनी और तुम", cap:"तुम्हारी स्क्रीन पर मैं", media:[{src:P("feb01-cafe-a")},{src:P("feb01-cafe-b")}],
+   text:"तुम कैफ़े में थीं और मैं तुम्हारी स्क्रीन के एक कोने में, अपने चश्मे के साथ। उस पल पास न होकर भी तुम्हारे दिन का हिस्सा होना अच्छा लगा था।"},
+  {date:"24 February 2026", title:"एक और लंबी-सी कॉल", cap:"बस यूँ ही तुम", media:[{src:P("feb24-call")}],
+   text:"डेनिम जैकेट, तुम्हारी हल्की-सी मुस्कान और वो कॉल जिसे खत्म करने का मन ही नहीं था। कभी-कभी बातों से ज़्यादा अच्छा बस तुम्हें देखते रहना लगता है।"},
+  {date:"28 February 2026", title:"जिस पर नज़र ठहर जाए", cap:"रौशनी से प्यारी मुस्कान", ratio:"3/4", media:[{src:P("feb28-cafe")}],
+   text:"गाल पर हाथ टिकाए तुम, पीछे चमकती लाइट्स… और मेरा ध्यान? वो तो बस तुम पर था। उस तस्वीर में कैफ़े कम, तुम्हारी मुस्कान ज़्यादा याद है।"},
+  {date:"15 June 2026", title:"इस बार साथ-साथ", cap:"तुम्हारी शरारत, मेरी मुस्कान", media:[{src:P("jun15-metro")}],
+   text:"मेट्रो स्टेशन पर सिर साथ, तुम्हारी आँखें धूप में सिकुड़ी हुईं और मेरा शांत दिखने का नाटक। तस्वीर छोटी-सी है, पर इसे देखकर आज भी वही पल याद आ जाता है।"},
+  {date:"31 July 2026", title:"एक छोटी-सी ऑटो सवारी", cap:"रास्ता यादगार हो गया", media:[{src:P("jul31-rickshaw")}],
+   text:"एक ऑटो, थोड़ी-सी जगह, सेल्फ़ी लेने की कोशिश और तुम्हारा मेरे पास यूँ ही टिक जाना। मंज़िल चाहे जो रही हो, उस सफ़र की सबसे अच्छी बात तुम थीं।"},
+  {date:"25 November 2026", title:"काली साड़ी वाली शाम", cap:"तुम, और बस तुम", ratio:"3/4", media:[{src:P("dec06-saree")},{src:P("dec06-collage")}],
+   text:"काली साड़ी पर सुनहरी किनारी, और तुम्हें देखकर मेरा कुछ पल के लिए सब भूल जाना। मैं सूट में था, पर सच कहूँ तो उस शाम सारी रौशनी तुम ही ले गई थीं। कुछ तस्वीरें धुँधली हैं, याद बिल्कुल साफ़ है।"},
+  {date:"17 December 2026", title:"धुंध भरी सर्द सुबह", cap:"ठंड, धुंध और तुम्हारा साथ", media:[{src:P("dec17-fog-a")},{src:P("dec17-fog-b")},V("v1"),V("v2"),V("v3")],
+   text:"सड़क पर धुंध थी, तुम्हारे कानों पर earmuffs थे, और उस ठंडी सुबह में तुम्हारे गाल पर एक प्यारी-सी किस। मौसम कितना भी ठंडा हो, तुम्हारे पास होने से सब कुछ थोड़ा गर्म-सा लगता है। उस दिन की तस्वीरें और वीडियो फिर से देखना—मुझे तो हर बार मुस्कान आ जाती है।"},
   {gallery:true, date:"Snapchat memories", title:"Little moments", media:[1,2,3,4,5,6].map(n=>({src:P("snap"+n)})),
-   text:"The goofy, blurry, unposed ones. These are my favorites."}
+   text:"ये वो तस्वीरें हैं जिनमें किसी ने पोज़ देने की कोशिश नहीं की। थोड़ी धुँधली, थोड़ी अजीब, और बिल्कुल हमारी। शायद इसी वजह से मेरी सबसे पसंदीदा हैं।"}
 ];
 /* ============================================ */
 
