@@ -172,7 +172,7 @@ const CONFIG = {
   startDate: "2026-01-15T18:58:00",          // change to the day it all began
   letter: "From a small screen in January to foggy winter mornings in December, every moment with you has been my favorite part of the year.\n\nThank you for the laughs, the blurry photos, the quiet days and the loud ones.\n\nThis page is small, but what I feel is not. I’m so happy it’s you.\n\nHere’s to every memory still waiting for us."
 };
-const P=n=>"photos/"+n+".jpg", V=n=>({type:"video",src:"videos/"+n+".mp4",poster:"photos/"+n+"-poster.jpg"});
+const P=n=>n+".jpg", V=n=>({type:"video",src:n+".mp4",poster:n+"-poster.jpg"});
 // Rewrite the titles and stories in your own words. Photos live in /photos and /videos.
 const MEMORIES = [
   {date:"15 January 2026", title:"Across the screen", cap:"Hello, you", media:[{src:P("jan15-call")}],
