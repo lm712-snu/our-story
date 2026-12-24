@@ -159,7 +159,7 @@ main::before{left:1rem}
   <p class="sign" id="sign"></p>
 </section>
 
-<div id="lb" role="dialog" aria-modal="true" aria-label="Memory">
+<div id="lb" role="dialog" aria-modal="true" aria-label="हमारी एक याद">
   <div class="card" id="card"></div>
   <div class="nav"><button id="prev">पिछली याद</button><button id="close">बंद करो</button><button id="next">अगली याद</button></div>
 </div>
@@ -190,7 +190,7 @@ const MEMORIES = [
   {date:"25 November 2026", title:"काली साड़ी वाली शाम", cap:"तुम, और बस तुम", ratio:"3/4", media:[{src:P("dec06-saree")},{src:P("dec06-collage")}],
    text:"काली साड़ी पर सुनहरी किनारी, और तुम्हें देखकर मेरा कुछ पल के लिए सब भूल जाना। मैं सूट में था, पर सच कहूँ तो उस शाम सारी रौशनी तुम ही ले गई थीं। कुछ तस्वीरें धुँधली हैं, याद बिल्कुल साफ़ है।"},
   {date:"17 December 2026", title:"धुंध भरी सर्द सुबह", cap:"ठंड, धुंध और तुम्हारा साथ", media:[{src:P("dec17-fog-a")},{src:P("dec17-fog-b")},V("v1"),V("v2"),V("v3")],
-   text:"सड़क पर धुंध थी, तुम्हारे कानों पर earmuffs थे, और उस ठंडी सुबह में तुम्हारे गाल पर एक प्यारी-सी किस। मौसम कितना भी ठंडा हो, तुम्हारे पास होने से सब कुछ थोड़ा गर्म-सा लगता है। उस दिन की तस्वीरें और वीडियो फिर से देखना—मुझे तो हर बार मुस्कान आ जाती है।"},
+   text:"सड़क पर धुंध थी, तुमने कान ढक रखे थे, और उस ठंडी सुबह में तुम्हारे गाल पर एक प्यारी-सी किस। मौसम कितना भी ठंडा हो, तुम्हारे पास होने से सब कुछ थोड़ा गर्म-सा लगता है। उस दिन की तस्वीरें और वीडियो फिर से देखना—मुझे तो हर बार मुस्कान आ जाती है।"},
   {gallery:true, date:"Snapchat memories", title:"Little moments", media:[1,2,3,4,5,6].map(n=>({src:P("snap"+n)})),
    text:"ये वो तस्वीरें हैं जिनमें किसी ने पोज़ देने की कोशिश नहीं की। थोड़ी धुँधली, थोड़ी अजीब, और बिल्कुल हमारी। शायद इसी वजह से मेरी सबसे पसंदीदा हैं।"}
 ];
@@ -198,7 +198,7 @@ const MEMORIES = [
 
 const $=s=>document.querySelector(s);
 $('#introTitle').textContent="For "+CONFIG.herName;
-$('#sign').textContent="Forever yours, "+CONFIG.yourName;
+$('#sign').textContent="हमेशा तुम्हारा, "+CONFIG.yourName;
 
 /* Curtain open */
 $('#openBtn').onclick=()=>{
