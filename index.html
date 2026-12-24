@@ -232,6 +232,9 @@ MEMORIES.forEach((m,i)=>{
   <button class="polaroid" aria-label="Open memory: ${m.title.replace(/"/g,'')}">
     <div class="photo">♥</div></button>`;
   el.querySelector('.date').textContent=m.date;
+  el.querySelector('.cap').textContent=m.cap||"";
+  el.querySelector('h3').textContent=m.title;
+  el.querySelector('.snip').textContent=m.text.split('.')[0]+'.';
   const ph=el.querySelector('.photo');ph.style.aspectRatio=m.ratio||"4/3";
   setImg(ph,thumb(m.media[0]));
   if(m.media.length>1){const b=document.createElement('span');b.className='more';b.textContent="♥ "+m.media.length;ph.appendChild(b)}
